@@ -1,4 +1,4 @@
-# Case Context
+## Case Context
 
 This case study documents the setup of a conversational chatbot as a customer operations tool, built to reduce repetitive workload and improve the customer experience. It was prototyped in Botpress with a Notion knowledge base, using a sanitized parking-access scenario.
 
