@@ -9,5 +9,4 @@ Strict data boundaries. The bot never requests or handles passwords or payment c
 Transparency. Users are told up front that they're talking to an AI that can make mistakes
 
 
-### Note 
-_This is a prototype. Efficiency gains are a hypothesis to be tested, not a measured result._
+Note: _This is a prototype. Efficiency gains are a hypothesis to be tested, not a measured result._
